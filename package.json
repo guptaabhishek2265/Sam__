@@ -1,0 +1,48 @@
+{
+  "name": "visual-regression-testing-suite",
+  "version": "1.0.0",
+  "description": "Comprehensive visual regression testing framework with Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:demo": "playwright test tests/customTest.spec.js",
+    "test:all-pages": "playwright test tests/allPagesVisualTest.spec.js",
+    "test:food-delivery": "playwright test tests/foodDeliveryAllPagesTest.spec.js",
+    "test:auth": "playwright test tests/loginAndCaptureDashboard.spec.js",
+    "test:multi-user": "playwright test tests/multiUserRoleVisualTest.spec.js",
+    "install-browsers": "playwright install",
+    "report": "playwright show-report",
+    "clean": "rimraf current/* diffs/* reports/*"
+  },
+  "keywords": [
+    "visual-regression",
+    "testing",
+    "playwright",
+    "automation",
+    "ui-testing",
+    "screenshot-testing",
+    "food-delivery",
+    "form-generator",
+    "authentication"
+  ],
+  "author": "Abhishek Gupta",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guptaabhishek2265/Sam__.git"
+  },
+  "bugs": {
+    "url": "https://github.com/guptaabhishek2265/Sam__/issues"
+  },
+  "homepage": "https://github.com/guptaabhishek2265/Sam__#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
